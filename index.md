@@ -1,5 +1,5 @@
 ---
 title: Welcome to my blog!
 ---
-[ ] - Paso 1
-[ ] - Paso 2
+- [ ] Paso 1
+- [ ]  Paso 2
